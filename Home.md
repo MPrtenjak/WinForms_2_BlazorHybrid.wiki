@@ -30,6 +30,32 @@ For this demonstration, we obtained the application from the webpage [sourcecode
 
 Please keep in mind that this repository aims to provide insights into the upgrading process and should not be considered a comprehensive solution for every legacy application scenario.
 
+## How to Use This Repository
+
+To make the most of this repository, follow the steps below:
+
+1. Clone the repository to your development computer using the following command:
+
+   ```
+   git clone <repository-url>
+   ```
+
+2. Once the repository is cloned, navigate to the project directory using the command:
+
+   ```
+   cd WinForms_2_BlazorHybrid
+   ```
+
+3. You can explore the code at each step by switching to the corresponding branch. The branch names follow the format `STEP1` to `STEP14`, representing each step of the upgrading process. Use the following command to switch to a specific branch:
+
+   ```
+   git checkout <branch-name>
+   ```
+
+4. Along with each commit, there is an extensive Wiki page that provides detailed documentation for each step. To access the Wiki pages, start from the [first step](../../wiki/STEP-1-Unzipping-the-initial-project) and follow the table of contents.
+
+By following these steps and referring to the associated Wiki pages, you can easily understand and navigate through the upgrading process of the legacy WinForms application to a Blazor Hybrid application.
+
 ## Steps:
 
 To navigate through the upgrading process, please refer to the table of contents on the right or [proceed to Step 1: Unzipping the Initial Project](STEP-1-Unzipping-the-initial-project). 
