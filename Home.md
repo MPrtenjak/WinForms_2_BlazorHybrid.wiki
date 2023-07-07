@@ -52,7 +52,7 @@ To make the most of this repository, follow the steps below:
    git checkout <branch-name>
    ```
 
-4. Along with each commit, there is an extensive Wiki page that provides detailed documentation for each step. To access the Wiki pages, start from the [first step](../../wiki/STEP-1-Unzipping-the-initial-project) and follow the table of contents.
+4. Along with each commit, there is an extensive Wiki page that provides detailed documentation for each step. To access the Wiki pages, start from the [first step](STEP-1-Unzipping-the-initial-project) and follow the table of contents.
 
 By following these steps and referring to the associated Wiki pages, you can easily understand and navigate through the upgrading process of the legacy WinForms application to a Blazor Hybrid application.
 
