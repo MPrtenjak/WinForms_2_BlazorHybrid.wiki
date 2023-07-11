@@ -6,7 +6,7 @@ By following this tutorial, we will add a new form to our project and host Blazo
 
 Closely following [the tutorial](https://learn.microsoft.com/en-us/aspnet/core/blazor/hybrid/tutorials/windows-forms?view=aspnetcore-7.0) we implement these steps:
 1. Add a **NuGet package**: [Microsoft.AspNetCore.Components.WebView.WindowsForms](https://nuget.org/packages/Microsoft.AspNetCore.Components.WebView.WindowsForms) (**NOTE:** Pay attention to use the 7.X version of this package as we are using .NET 7.0)
-2. **Change Project SDK** from `Microsoft.NET.Sdk.Razor` to `Microsoft.NET.Sdk`
+2. **Change Project SDK** from `Microsoft.NET.Sdk` to `Microsoft.NET.Sdk.Razor`
 3. Add `_Imports.razor `file
 4. Add `wwwroot` folder with `index.html` 
 5. Add `css` folder under `wwwroot` and add `app.css` file
