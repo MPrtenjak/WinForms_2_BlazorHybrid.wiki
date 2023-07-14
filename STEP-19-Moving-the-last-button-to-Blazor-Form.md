@@ -55,3 +55,8 @@ private void OpenNewView(object sender, EventArgs e)
 ## Result: Move the Last Button to the Blazor Form
 
 By implementing the "OpenNewView" functionality in the Blazor form, we have successfully moved the last button from the Main form to the Blazor form.
+
+
+**BACK:** [STEP 18 Implementing Clear Action](STEP-18-Implementing-Clear-Action)
+
+**FORWARD:** [STEP 20 Show only the Blazor page on the main from](STEP-20-Show-only-the-Blazor-page-on-the-main-from)
