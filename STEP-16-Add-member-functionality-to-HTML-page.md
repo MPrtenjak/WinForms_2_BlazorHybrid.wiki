@@ -136,3 +136,9 @@ When you enter data into the Blazor form and click the "Add" button, the followi
 4. The data table will be refreshed to display the newly added member.
 
 All these actions are performed in our legacy application without having to write additional code.
+
+
+
+**BACK:** [STEP 15 Make a page prettier by using the Bootstrap library](STEP-15-Make-a-page-prettier-by-using-the-Bootstrap-library)
+
+**FORWARD:** [STEP 17 Implementing Update Action](STEP-17-Implementing-Update-Action)
