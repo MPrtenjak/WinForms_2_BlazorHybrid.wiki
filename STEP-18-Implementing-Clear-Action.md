@@ -55,3 +55,8 @@ private void ClearMember(object sender, EventArgs e)
 ## Result: Clear Data from the Blazor Form
 
 By implementing the "Clear" functionality in the Blazor form, we have successfully moved the clear functionality from the Main form to the Blazor form.
+
+
+**BACK:** [STEP 17 Implementing Update Action](STEP-17-Implementing-Update-Action)
+
+**FORWARD:** [STEP 19 Moving the last button to Blazor Form](STEP-19-Moving-the-last-button-to-Blazor-Form)
