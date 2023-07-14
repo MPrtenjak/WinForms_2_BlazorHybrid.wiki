@@ -39,4 +39,4 @@ With these changes, users can now choose to work with either the traditional `Da
 
 **BACK:** [STEP 13 Update legacy application to handle EditMember and DeleteMember Events](STEP-13-Update-legacy-application-to-handle-EditMember-and-DeleteMember-Events)
 
-**FORWARD:** [STEP 16 Add member functionality to HTML page](STEP-16-Add-member-functionality-to-HTML-page)
+**FORWARD:** [STEP 15 Make a page prettier by using the Bootstrap library](STEP-15-Make-a-page-prettier-by-using-the-Bootstrap-library)
