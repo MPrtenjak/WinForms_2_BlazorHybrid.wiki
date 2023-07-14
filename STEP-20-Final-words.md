@@ -36,4 +36,4 @@ Happy coding!
 
 
 
-**BACK:** [STEP 14 Adding Blazor form to original form on a legacy application](STEP-14-Adding-Blazor-form-to-original-form-on-a-legacy-application)
+**BACK:** [STEP 20 Show only the Blazor page on the main from](STEP-20-Show-only-the-Blazor-page-on-the-main-from)
