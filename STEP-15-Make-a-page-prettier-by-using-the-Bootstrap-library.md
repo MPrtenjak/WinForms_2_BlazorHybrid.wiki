@@ -46,3 +46,8 @@ Now that we have access to the Bootstrap library, we can enhance the appearance 
 ## Result: Aesthetically Enhanced Page
 
 By incorporating the Bootstrap library into our project, we have unlocked the power of Bootstrap's CSS framework. As a result, the `Member` page now boasts a more visually appealing design, thanks to the utilization of Bootstrap-styled elements.
+
+
+**BACK:** [STEP 14 Adding Blazor form to original form on a legacy application](STEP-14-Adding-Blazor-form-to-original-form-on-a-legacy-application)
+
+**FORWARD:** [STEP 16 Add member functionality to HTML page](STEP-16-Add-member-functionality-to-HTML-page)
