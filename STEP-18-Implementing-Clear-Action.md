@@ -2,7 +2,7 @@
 
 In the previous step, we added the "Update" functionality to the Blazor form. Now, we will add the "Clear" functionality.
 
-### Step 17.1: Update the Blazor Form
+### Step 18.1: Update the Blazor Form
 
 #### Add a Button
 
@@ -20,7 +20,7 @@ private void ClearMember()
 }
 ```
 
-### Step 17.2: Update the MessageBroker
+### Step 18.2: Update the MessageBroker
 
 ```C#
 public event EventHandler ClearMemberEvent;
@@ -31,7 +31,7 @@ public void ClearMember()
 }
 ```
 
-### Step 17.3: Update the Main Form
+### Step 18.3: Update the Main Form
 
 The Main form needs to respond to the `ClearMemberEvent`, so we need to subscribe and unsubscribe accordingly:
 
