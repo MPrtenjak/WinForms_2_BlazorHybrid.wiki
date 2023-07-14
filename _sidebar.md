@@ -14,9 +14,9 @@
 ##  [STEP 13 Update legacy application to handle EditMember and DeleteMember Events](STEP-13-Update-legacy-application-to-handle-EditMember-and-DeleteMember-Events)
 ##  [STEP 14 Adding Blazor form to original form on a legacy application](STEP-14-Adding-Blazor-form-to-original-form-on-a-legacy-application)
 ##  [STEP 15 Make a page prettier by using the Bootstrap library](STEP-15-Make-a-page-prettier-by-using-the-Bootstrap-library)
-##  [STEP 16 Add member functionality to HTML page](STEP-16-Add-member-functionality-to-HTML-page
-##  [STEP 17 Implementing Update Action](STEP-17-Implementing-Update-Action
-##  [STEP 18 Implementing Clear Action](STEP-18-Implementing-Clear-Action
-##  [STEP 19 Moving the last button to Blazor Form](STEP-19-Moving-the-last-button-to-Blazor-Form
-##  [STEP 20 Show only the Blazor page on the main from](STEP-20-Show-only-the-Blazor-page-on-the-main-from
-##  [STEP 20 Final words](STEP-20-Final-words
+##  [STEP 16 Add member functionality to HTML page](STEP-16-Add-member-functionality-to-HTML-page)
+##  [STEP 17 Implementing Update Action](STEP-17-Implementing-Update-Action)
+##  [STEP 18 Implementing Clear Action](STEP-18-Implementing-Clear-Action)
+##  [STEP 19 Moving the last button to Blazor Form](STEP-19-Moving-the-last-button-to-Blazor-Form)
+##  [STEP 20 Show only the Blazor page on the main from](STEP-20-Show-only-the-Blazor-page-on-the-main-from)
+##  [STEP 20 Final words](STEP-20-Final-words)
