@@ -88,3 +88,8 @@ We can also remove the "Update" button from the Main form.
 ## Result: Update Members from the Blazor Form
 
 By implementing the "Add Member" functionality in the previous step and adding the "Update Member" functionality in this step, we have successfully updated members from the Blazor form. All this was accomplished by utilizing the existing functions in the legacy codebase.
+
+
+**BACK:** [STEP 16 Add member functionality to HTML page](STEP-16-Add-member-functionality-to-HTML-page)
+
+**FORWARD:** [STEP 18 Implementing Clear Action](STEP-18-Implementing-Clear-Action)
