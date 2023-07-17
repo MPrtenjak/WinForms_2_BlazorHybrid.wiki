@@ -1,6 +1,6 @@
 ## Improvement: Adding a Blazor Form to the Legacy Application
 
-In this final step, we will enhance our legacy application by integrating the Blazor form. Users can now choose to work with either the traditional `DataGridView` **or the new Blazor form**.
+In this step, we will enhance our legacy application by integrating the Blazor form. Users can now choose to work with either the traditional `DataGridView` **or the new Blazor form**.
 
 To implement this improvement, we will add a `TabControl` to the `Main` form and include both the `DataGridView` and the Blazor form as separate tabs.
 
