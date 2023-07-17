@@ -12,4 +12,4 @@ By implementing this improvement, we have successfully updated the old legacy pr
 
 **BACK:** [STEP 19 Moving the last button to Blazor Form](STEP-19-Moving-the-last-button-to-Blazor-Form)
 
-**FORWARD:** [STEP 20 Final words](STEP-20-Final-words)
+**FORWARD:** [STEP 21 Final words](STEP-21-Final-words)

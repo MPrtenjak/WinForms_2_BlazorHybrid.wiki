@@ -19,4 +19,4 @@
 ##  [STEP 18 Implementing Clear Action](STEP-18-Implementing-Clear-Action)
 ##  [STEP 19 Moving the last button to Blazor Form](STEP-19-Moving-the-last-button-to-Blazor-Form)
 ##  [STEP 20 Show only the Blazor page on the main from](STEP-20-Show-only-the-Blazor-page-on-the-main-from)
-##  [STEP 20 Final words](STEP-20-Final-words)
+##  [STEP 21 Final words](STEP-21-Final-words)
