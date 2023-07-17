@@ -4,7 +4,7 @@ Welcome to the WinForms_2_BlazorHybrid GitHub repository!
 
 This repository serves as a comprehensive guide for upgrading a legacy C# WinForms application with Blazor Hybrid. Throughout the process, we will walk you through each step of the upgrade and provide detailed documentation for easy reference.
 
-[[imgs/old-form|Old windows Form]]
+[[/images/old-form|Old windows Form]]
 
 ## Important Note:
 
